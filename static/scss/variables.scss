@@ -1,0 +1,88 @@
+/**
+ * @description 全局样式变量定义
+ * @author Paw Cooperative Team
+ * @date 2025-10-03
+ */
+
+// ==================== 主色调 ====================
+$primary-color: #ff9500;           // 主橙色 - 用于主要按钮、强调元素
+$warm-color: #ff9500;              // 温暖橙色 - 品牌色
+$warm-color-light: #ffb340;        // 浅橙色 - 渐变、悬停状态
+$warm-color-dark: #e07900;         // 深橙色 - 按下状态
+
+// ==================== 辅助色 ====================
+$secondary-color: #fef6e6;         // 次要色 - 背景浅色
+$text-color: #5b3a1d;              // 文字主色 - 深棕色
+$blue-color: #4096ff;              // 蓝色 - 收入、生活分类
+$purple-color: #8f44fd;            // 紫色 - 工作分类
+$yellow-color: #fcbf29;            // 黄色 - 学习分类
+$green-color: #34c759;             // 绿色 - 健康分类、成功状态
+$red-color: #ff375f;               // 红色 - 社交分类、危险状态
+
+// ==================== 背景与渐变 ====================
+$bg-gradient-start: #fef6e6;       // 渐变起始色
+$bg-gradient-end: #ffda8c;         // 渐变结束色
+$card-bg-color: rgba(255, 255, 255, 0.75);  // 卡片背景色
+
+// ==================== 功能色 ====================
+$success-color: #34c759;           // 成功
+$warning-color: #fcbf29;           // 警告
+$error-color: #ff375f;             // 错误
+$info-color: #4096ff;              // 信息
+
+// ==================== 字体大小 ====================
+$font-size-xs: 24rpx;              // 辅助信息
+$font-size-sm: 28rpx;              // 次要内容
+$font-size-base: 32rpx;            // 正文内容
+$font-size-lg: 36rpx;              // 小标题
+$font-size-xl: 40rpx;              // 标题
+$font-size-2xl: 48rpx;             // 大标题
+$font-size-3xl: 64rpx;             // 特大数字
+
+// ==================== 字重 ====================
+$font-weight-normal: 400;          // 常规
+$font-weight-medium: 500;          // 中等
+$font-weight-semibold: 600;        // 半粗
+$font-weight-bold: 700;            // 粗体
+
+// ==================== 间距规范 ====================
+$spacing-xs: 8rpx;                 // 超小间距
+$spacing-sm: 16rpx;                // 小间距
+$spacing-md: 24rpx;                // 中等间距
+$spacing-lg: 32rpx;                // 大间距
+$spacing-xl: 40rpx;                // 超大间距
+$spacing-2xl: 48rpx;               // 特大间距
+$spacing-3xl: 64rpx;               // 巨大间距
+
+// ==================== 圆角规范 ====================
+$radius-sm: 16rpx;                 // 小圆角
+$radius-md: 24rpx;                 // 中圆角
+$radius-lg: 32rpx;                 // 大圆角
+$radius-xl: 40rpx;                 // 超大圆角
+$radius-full: 50%;                 // 圆形
+
+// ==================== 阴影规范 ====================
+$shadow-sm: 0 4rpx 16rpx rgba(0, 0, 0, 0.05);
+$shadow-md: 0 8rpx 30rpx rgba(0, 0, 0, 0.08);
+$shadow-lg: 0 16rpx 40rpx rgba(0, 0, 0, 0.1);
+$shadow-xl: 0 24rpx 50rpx rgba(255, 149, 0, 0.15);
+$shadow-warm: 0 8rpx 30rpx rgba(255, 149, 0, 0.3);
+
+// ==================== 分类颜色映射 ====================
+$category-colors: (
+  'life': $blue-color,             // 生活 - 蓝色
+  'work': $purple-color,           // 工作 - 紫色
+  'study': $yellow-color,          // 学习 - 黄色
+  'health': $green-color,          // 健康 - 绿色
+  'social': $red-color,            // 社交 - 红色
+  'other': $warm-color             // 其他 - 橙色
+);
+
+// ==================== 优先级颜色映射 ====================
+$priority-colors: (
+  'urgent': #DC2626,               // 紧急 - 深红色
+  'high': $red-color,              // 高 - 红色
+  'medium': $yellow-color,         // 中 - 黄色
+  'low': $green-color              // 低 - 绿色
+);
+

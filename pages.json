@@ -1,5 +1,29 @@
 {
   "pages": [{
+    "path": "pages/account/index",
+    "style": {
+      "navigationBarTitleText": "记账",
+      "navigationStyle": "custom",
+      "enablePullDownRefresh": true
+    }
+  }, {
+    "path": "pages/task/planning",
+    "style": {
+      "navigationBarTitleText": "规划",
+      "navigationStyle": "custom",
+      "enablePullDownRefresh": true
+    }
+  }, {
+    "path": "pages/work/index",
+    "style": {
+      "navigationBarTitleText": "工作台"
+    }
+  }, {
+    "path": "pages/mine/index",
+    "style": {
+      "navigationBarTitleText": "我的"
+    }
+  }, {
     "path": "pages/login",
     "style": {
       "navigationBarTitleText": "登录"
@@ -14,16 +38,6 @@
     "style": {
       "navigationBarTitleText": "若依移动端框架",
       "navigationStyle": "custom"
-    }
-  }, {
-    "path": "pages/work/index",
-    "style": {
-      "navigationBarTitleText": "工作台"
-    }
-  }, {
-    "path": "pages/mine/index",
-    "style": {
-      "navigationBarTitleText": "我的"
     }
   }, {
     "path": "pages/mine/avatar/index",
@@ -70,22 +84,118 @@
     "style": {
       "navigationBarTitleText": "浏览文本"
     }
+  }, {
+    "path": "pages/task/todos",
+    "style": {
+      "navigationBarTitleText": "任务列表",
+      "navigationStyle": "custom",
+      "enablePullDownRefresh": true
+    }
+  }, {
+    "path": "pages/task/my-day",
+    "style": {
+      "navigationBarTitleText": "我的一天",
+      "navigationStyle": "custom",
+      "enablePullDownRefresh": true
+    }
+  }, {
+    "path": "pages/task/add",
+    "style": {
+      "navigationBarTitleText": "添加任务",
+      "navigationStyle": "custom"
+    }
+  }, {
+    "path": "pages/task/detail",
+    "style": {
+      "navigationBarTitleText": "任务详情",
+      "navigationStyle": "custom",
+      "enablePullDownRefresh": true
+    }
+  }, {
+    "path": "pages/account/add",
+    "style": {
+      "navigationBarTitleText": "添加记账",
+      "navigationStyle": "custom"
+    }
+  }, {
+    "path": "pages/account/assets",
+    "style": {
+      "navigationBarTitleText": "资产",
+      "navigationStyle": "custom",
+      "enablePullDownRefresh": true
+    }
+  }, {
+    "path": "pages/account/statistics",
+    "style": {
+      "navigationBarTitleText": "统计",
+      "navigationStyle": "custom",
+      "enablePullDownRefresh": true
+    }
+  }, {
+    "path": "pages/account/budget",
+    "style": {
+      "navigationBarTitleText": "预算",
+      "navigationStyle": "custom",
+      "enablePullDownRefresh": true
+    }
+  }, {
+    "path": "pages/account/report",
+    "style": {
+      "navigationBarTitleText": "报表",
+      "navigationStyle": "custom",
+      "enablePullDownRefresh": true
+    }
+  }, {
+    "path": "pages/account/record-detail",
+    "style": {
+      "navigationBarTitleText": "记账详情",
+      "navigationStyle": "custom"
+    }
+  }, {
+    "path": "pages/account/wallet-edit",
+    "style": {
+      "navigationBarTitleText": "钱包管理",
+      "navigationStyle": "custom"
+    }
+  }, {
+    "path": "pages/account/asset-edit",
+    "style": {
+      "navigationBarTitleText": "资产管理",
+      "navigationStyle": "custom"
+    }
+  }, {
+    "path": "pages/account/debt-edit",
+    "style": {
+      "navigationBarTitleText": "负债管理",
+      "navigationStyle": "custom"
+    }
+  }, {
+    "path": "pages/account/budget-edit",
+    "style": {
+      "navigationBarTitleText": "预算设置",
+      "navigationStyle": "custom"
+    }
   }],
   "tabBar": {
-    "color": "#000000",
-    "selectedColor": "#000000",
+    "color": "rgba(91, 58, 29, 0.6)",
+    "selectedColor": "#ff9500",
     "borderStyle": "white",
     "backgroundColor": "#ffffff",
     "list": [{
-        "pagePath": "pages/index",
+        "pagePath": "pages/task/planning",
+        "iconPath": "static/images/tabbar/planning.png",
+        "selectedIconPath": "static/images/tabbar/planning_.png",
+        "text": "规划"
+      }, {
+        "pagePath": "pages/account/index",
         "iconPath": "static/images/tabbar/home.png",
         "selectedIconPath": "static/images/tabbar/home_.png",
-        "text": "首页"
+        "text": "记账"
       }, {
         "pagePath": "pages/work/index",
         "iconPath": "static/images/tabbar/work.png",
         "selectedIconPath": "static/images/tabbar/work_.png",
-        "text": "工作台"
+        "text": "应用"
       }, {
         "pagePath": "pages/mine/index",
         "iconPath": "static/images/tabbar/mine.png",

@@ -188,13 +188,14 @@
 					}
 				})
 			},
-			// 登录成功后，处理函数
-			loginSuccess(result) {
-				// 设置用户信息
-				this.$store.dispatch('GetInfo').then(res => {
-					this.$tab.reLaunch('/pages/index')
-				})
-			},
+		// 登录成功后，处理函数
+		loginSuccess(result) {
+			// 设置用户信息
+			this.$store.dispatch('GetInfo').then(res => {
+				// 跳转到记账主页（tabBar首页）
+				this.$tab.reLaunch('/pages/account/index')
+			})
+		},
 			
 			// 微信登录相关方法
 			// 微信一键登录+手机号授权 (小程序专用)
